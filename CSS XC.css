@@ -10,10 +10,20 @@ body {
     background-color: #9C96EB;
 }
 
+h3 {
+    text-align: center;
+}
+
+h4 {
+    text-align: center;
+}
+
 #img_XC_canyon {
-    width: 100%;
+    margin-left: 90px;
+    width: 75%;
 }
 
 #img_XC_rockrider {
-    width: 100%;
+    width: 75%;
+    margin-left: 90px;
 }
